@@ -22,26 +22,14 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [979](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [13](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/vivarium](https://github.com/aletheia-works/vivarium) | 0 | [5](https://github.com/aletheia-works/vivarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/duplicati.png?size=40" width="20" height="20"> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [1](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/coi-serviceworker](https://github.com/aletheia-works/coi-serviceworker) | 0 | [1](https://github.com/aletheia-works/coi-serviceworker/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [1](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
-- `2026-12-04` **aletheia-works/paludarium** — [test(processes): compare kernel-sent signals to a nested PID namespace&#x27;s init](https://github.com/aletheia-works/paludarium/pull/1411)
-- `2026-12-04` **aletheia-works/vivarium** — [fix(ci): feed the recipe path to grep through a here-string](https://github.com/aletheia-works/vivarium/pull/772)
-- `2026-11-26` **aletheia-works/formicarium** — [fix(showcase): resolve zlib from its GitHub release](https://github.com/aletheia-works/formicarium/pull/321)
-- `2026-11-19` **duplicati/duplicati** — [Find created APFS snapshot by date instead of last listed snapshot](https://github.com/duplicati/duplicati/pull/7920)
-- `2026-11-11` **aletheia-works/coi-serviceworker** — [chore(actions): pin aletheia-works/.github v1.4.1, so the bot&#x27;s autofix push gets reviewed](https://github.com/aletheia-works/coi-serviceworker/pull/27)
-- `2026-11-11` **aletheia-works/.github** — [fix(workflows): let aletheia-works-bot&#x27;s autofix push start the Claude review](https://github.com/aletheia-works/.github/pull/88)
 
 </details>
 
-<sub>1,000 merged PRs across 6 external repositories · updated 2026-12-04 by GitHub Actions</sub>
+<sub>0 merged PRs across 0 external repositories · updated 2026-12-05 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
