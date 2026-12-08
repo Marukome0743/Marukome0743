@@ -22,14 +22,16 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
+| <img src="https://github.com/duplicati.png?size=40" width="20" height="20"> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [1](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
+- `2026-11-19` **duplicati/duplicati** — [Find created APFS snapshot by date instead of last listed snapshot](https://github.com/duplicati/duplicati/pull/7920)
 
 </details>
 
-<sub>0 merged PRs across 0 external repositories · updated 2026-12-07 by GitHub Actions</sub>
+<sub>1 merged PRs across 1 external repositories · updated 2026-12-08 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
