@@ -24,16 +24,17 @@
 | :-: | :-- | --: | --: |
 | <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.0k | [132](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 441 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/vercel.png?size=40" width="20" height="20"> | [vercel/next.js](https://github.com/vercel/next.js) | 144.1k | [36](https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [42](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/vercel.png?size=40" width="20" height="20"> | [vercel/next.js](https://github.com/vercel/next.js) | 144.0k | [36](https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/Xinyuan-LilyGO.png?size=40" width="20" height="20"> | [Xinyuan-LilyGO/LilyGo-T-SIM7080G](https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G) | 145 | [28](https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 740 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/Dokploy.png?size=40" width="20" height="20"> | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 39.0k | [19](https://github.com/Dokploy/dokploy/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/conventional-changelog.png?size=40" width="20" height="20"> | [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) | 18.9k | [16](https://github.com/conventional-changelog/commitlint/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20"> | [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 23.9k | [14](https://github.com/JanDeDobbeleer/oh-my-posh/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
+- `2026-12-12` **aletheia-works/paludarium** — [fix(sockets): let read and readv of an AF_UNIX socket copy out up to the page that faults](https://github.com/aletheia-works/paludarium/pull/1478)
 - `2026-11-19` **duplicati/duplicati** — [Find created APFS snapshot by date instead of last listed snapshot](https://github.com/duplicati/duplicati/pull/7920)
 - `2026-11-06` **Dolibarr/dolibarr** — [FIX REST API: POST /shipments/{id}/lines stores a kit without its components](https://github.com/Dolibarr/dolibarr/pull/42732)
 - `2026-10-31` **jj-vcs/jj** — [web/docs: update astro to 7.4.4 and depend on @astrojs/markdown-remark](https://github.com/jj-vcs/jj/pull/10516)
@@ -41,11 +42,10 @@
 - `2026-10-07` **aubepkg/aube** — [fix(dlx): resolve relative file: specs from the invoking directory](https://github.com/aubepkg/aube/pull/1708)
 - `2026-10-07` **jdx/pitchfork** — [fix(supervisor): name where a port is taken when a daemon cannot start on it](https://github.com/jdx/pitchfork/pull/1017)
 - `2026-10-03` **jdx/mise** — [fix(task): report a timed-out task as failed even when it exits cleanly](https://github.com/jdx/mise/pull/13930)
-- `2026-09-20` **rustfs/rustfs** — [ci(docker): sync the Docker Hub overview from README.md on release](https://github.com/rustfs/rustfs/pull/8034)
 
 </details>
 
-<sub>463 merged PRs across 69 external repositories · updated 2026-12-11 by GitHub Actions</sub>
+<sub>505 merged PRs across 70 external repositories · updated 2026-12-12 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
