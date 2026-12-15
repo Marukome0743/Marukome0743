@@ -22,21 +22,21 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.0k | [132](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [91](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 441 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [137](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.1k | [132](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 442 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/vercel.png?size=40" width="20" height="20"> | [vercel/next.js](https://github.com/vercel/next.js) | 144.0k | [36](https://github.com/vercel/next.js/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/Xinyuan-LilyGO.png?size=40" width="20" height="20"> | [Xinyuan-LilyGO/LilyGo-T-SIM7080G](https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G) | 145 | [28](https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 740 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 742 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/Dokploy.png?size=40" width="20" height="20"> | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 39.1k | [19](https://github.com/Dokploy/dokploy/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/conventional-changelog.png?size=40" width="20" height="20"> | [conventional-changelog/commitlint](https://github.com/conventional-changelog/commitlint) | 18.9k | [16](https://github.com/conventional-changelog/commitlint/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
-- `2026-12-14` **aletheia-works/paludarium** — [feat(bpf): name a map by its index in fd_array, as the loader&#x27;s array holds it](https://github.com/aletheia-works/paludarium/pull/1528)
-- `2026-12-13` **aletheia-works/formicarium** — [chore(deps): bump @biomejs/biome to 2.6.11 to match lint autofix](https://github.com/aletheia-works/formicarium/pull/344)
-- `2026-11-19` **duplicati/duplicati** — [Find created APFS snapshot by date instead of last listed snapshot](https://github.com/duplicati/duplicati/pull/7920)
+- `2026-12-15` **aletheia-works/paludarium** — [fix(files): give Linux&#x27;s errnos for host errors and for names to make](https://github.com/aletheia-works/paludarium/pull/1576)
+- `2026-12-15` **aletheia-works/formicarium** — [chore(deps): bump @aletheia-works/coi-serviceworker from 0.2.0 to 0.2.1](https://github.com/aletheia-works/formicarium/pull/350)
+- `2026-12-15` **duplicati/duplicati** — [Use macos for macOS package type ids, accept the legacy osx](https://github.com/duplicati/duplicati/pull/8303)
 - `2026-11-06` **Dolibarr/dolibarr** — [FIX REST API: POST /shipments/{id}/lines stores a kit without its components](https://github.com/Dolibarr/dolibarr/pull/42732)
 - `2026-10-31` **jj-vcs/jj** — [web/docs: update astro to 7.4.4 and depend on @astrojs/markdown-remark](https://github.com/jj-vcs/jj/pull/10516)
 - `2026-10-22` **awslabs/aidlc-workflows** — [fix(gates): the gate reply says when Accept as-is is on offer, so a park keeps it](https://github.com/awslabs/aidlc-workflows/pull/2905)
@@ -45,7 +45,7 @@
 
 </details>
 
-<sub>555 merged PRs across 71 external repositories · updated 2026-12-14 by GitHub Actions</sub>
+<sub>604 merged PRs across 71 external repositories · updated 2026-12-15 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
