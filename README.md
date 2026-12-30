@@ -22,20 +22,20 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [650](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [662](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.6k | [132](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 448 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 757 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [18](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 449 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 760 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [19](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/awslabs.png?size=40" width="20" height="20"> | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7.6k | [12](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/Dokploy.png?size=40" width="20" height="20"> | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) | 39.3k | [10](https://github.com/Dokploy/dokploy/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/google-github-actions.png?size=40" width="20" height="20"> | [google-github-actions/run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) | 2.2k | [9](https://github.com/google-github-actions/run-gemini-cli/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [8](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
-- `2026-12-27` **aletheia-works/paludarium** — [fix(files): make symbolic links to long names, and count an open FIFO&#x27;s names](https://github.com/aletheia-works/paludarium/pull/2118)
-- `2026-12-27` **aletheia-works/formicarium** — [ci(showcase): type-check the site&#x27;s .astro files with TypeScript 7 alone](https://github.com/aletheia-works/formicarium/pull/374)
+- `2026-12-30` **aletheia-works/paludarium** — [feat(io-uring): count the completions of workers on an async eventfd](https://github.com/aletheia-works/paludarium/pull/2137)
+- `2026-12-29` **aletheia-works/formicarium** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/formicarium/pull/373)
 - `2026-12-27` **aletheia-works/vivarium** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/vivarium/pull/820)
 - `2026-12-27` **aletheia-works/coi-serviceworker** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/coi-serviceworker/pull/22)
 - `2026-12-27` **aletheia-works/.github** — [feat(workflows): update to major versions by Dependabot too, and merge them alike](https://github.com/aletheia-works/.github/pull/112)
@@ -45,7 +45,7 @@
 
 </details>
 
-<sub>1,000 merged PRs across 42 external repositories · updated 2026-12-29 by GitHub Actions</sub>
+<sub>1,000 merged PRs across 40 external repositories · updated 2026-12-30 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
