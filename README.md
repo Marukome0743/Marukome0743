@@ -22,30 +22,30 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 2 | [662](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.6k | [132](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 449 | [68](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 760 | [23](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [19](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/awslabs.png?size=40" width="20" height="20"> | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7.6k | [12](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/google-github-actions.png?size=40" width="20" height="20"> | [google-github-actions/run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) | 2.2k | [9](https://github.com/google-github-actions/run-gemini-cli/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [8](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 3 | [711](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.6k | [121](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 448 | [67](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 763 | [22](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [20](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/awslabs.png?size=40" width="20" height="20"> | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7.7k | [12](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [9](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/vivarium](https://github.com/aletheia-works/vivarium) | 0 | [8](https://github.com/aletheia-works/vivarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
-- `2026-12-30` **aletheia-works/paludarium** — [feat(io-uring): count the completions of workers on an async eventfd](https://github.com/aletheia-works/paludarium/pull/2137)
-- `2026-12-29` **aletheia-works/formicarium** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/formicarium/pull/373)
-- `2026-12-27` **aletheia-works/vivarium** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/vivarium/pull/820)
-- `2026-12-27` **aletheia-works/coi-serviceworker** — [ci(lint): check the workflows with arbitre in place of actionlint](https://github.com/aletheia-works/coi-serviceworker/pull/22)
-- `2026-12-27` **aletheia-works/.github** — [feat(workflows): update to major versions by Dependabot too, and merge them alike](https://github.com/aletheia-works/.github/pull/112)
+- `2026-12-31` **aletheia-works/paludarium** — [docs(cpu): say how a jump to an address that is not canonical differs from Linux](https://github.com/aletheia-works/paludarium/pull/2188)
+- `2026-12-30` **aletheia-works/coi-serviceworker** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/coi-serviceworker/pull/27)
+- `2026-12-30` **aletheia-works/formicarium** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/formicarium/pull/382)
+- `2026-12-30` **aletheia-works/vivarium** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/vivarium/pull/828)
+- `2026-12-30` **aletheia-works/.github** — [fix(workflows): review pull requests with Sonnet 5.6 instead of Opus 5.6](https://github.com/aletheia-works/.github/pull/129)
 - `2026-12-21` **duplicati/duplicati** — [Leave out other file systems below a source that is reached through a link](https://github.com/duplicati/duplicati/pull/8441)
 - `2026-11-06` **Dolibarr/dolibarr** — [FIX REST API: POST /shipments/{id}/lines stores a kit without its components](https://github.com/Dolibarr/dolibarr/pull/42732)
 - `2026-10-31` **jj-vcs/jj** — [web/docs: update astro to 7.4.4 and depend on @astrojs/markdown-remark](https://github.com/jj-vcs/jj/pull/10516)
 
 </details>
 
-<sub>1,000 merged PRs across 40 external repositories · updated 2026-12-30 by GitHub Actions</sub>
+<sub>1,000 merged PRs across 22 external repositories · updated 2026-12-31 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
