@@ -22,10 +22,10 @@
 <!--START_SECTION:oss-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 3 | [743](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.7k | [92](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 3 | [764](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/mise](https://github.com/jdx/mise) | 37.7k | [71](https://github.com/jdx/mise/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/aquaproj.png?size=40" width="20" height="20"> | [aquaproj/aqua-registry](https://github.com/aquaproj/aqua-registry) | 448 | [67](https://github.com/aquaproj/aqua-registry/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
-| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 763 | [22](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
+| <img src="https://github.com/jdx.png?size=40" width="20" height="20"> | [jdx/pitchfork](https://github.com/jdx/pitchfork) | 768 | [22](https://github.com/jdx/pitchfork/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [20](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/awslabs.png?size=40" width="20" height="20"> | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | 7.7k | [12](https://github.com/awslabs/aidlc-workflows/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
 | <img src="https://github.com/aletheia-works.png?size=40" width="20" height="20"> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [9](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AMarukome0743+is%3Amerged) |
@@ -34,7 +34,7 @@
 <details>
 <summary><b>🆕 Latest merged pull requests</b></summary>
 
-- `2027-01-01` **aletheia-works/paludarium** — [fix(cpu): tell a far call&#x27;s stack from the end of its pointer, by the pointer&#x27;s size](https://github.com/aletheia-works/paludarium/pull/2221)
+- `2027-01-01` **aletheia-works/paludarium** — [feat(net): take SO_RCVLOWAT on a TCP connection of the loopback](https://github.com/aletheia-works/paludarium/pull/2241)
 - `2026-12-30` **aletheia-works/coi-serviceworker** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/coi-serviceworker/pull/27)
 - `2026-12-30` **aletheia-works/formicarium** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/formicarium/pull/382)
 - `2026-12-30` **aletheia-works/vivarium** — [ci(review): move the Claude review to v3.0.2 (Sonnet 5.6)](https://github.com/aletheia-works/vivarium/pull/828)
@@ -45,7 +45,7 @@
 
 </details>
 
-<sub>1,000 merged PRs across 20 external repositories · updated 2027-01-01 by GitHub Actions</sub>
+<sub>1,000 merged PRs across 20 external repositories · updated 2027-01-02 by GitHub Actions</sub>
 <!--END_SECTION:oss-->
 
 ## 🛠️ Tech stack
